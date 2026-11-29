@@ -48,7 +48,7 @@ fn extend_router(app: Router<Arc<RiskState>>, _state: Arc<RiskState>) -> Router<
         .route("/v1/trader-state", get(trader_state).post(set_trader_state))
         .route("/v1/trader-state/{usr_id}", get(trader_state_one))
         .route("/v1/limits", get(list_limits).post(create_limit))
-        // Admin RFW pages.
+        // Admin SDUI pages.
         .route("/v1/admin/ui/{*page}", get(admin_ui::get_admin_ui))
         // ── Shield policy-admin API (shared
         // implementation; handlers generic over this state via HasPolicyAdmin).

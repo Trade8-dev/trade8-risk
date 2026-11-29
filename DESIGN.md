@@ -206,7 +206,7 @@ erDiagram
 | `GET /v1/trader-state` · `GET /v1/trader-state/{usr_id}` | `trade8:risk:limits:read` | - |
 | `POST /v1/trader-state` | `trade8:risk:trader:state:write` | `trade8:risk:trader:state` |
 
-### Admin (RFW `GET /v1/admin/ui/{page}` + data endpoints)
+### Admin (SDUI `GET /v1/admin/ui/{page}` + data endpoints)
 
 | Page | Data endpoint |
 |---|---|
